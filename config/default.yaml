@@ -1,0 +1,32 @@
+# Default configuration for RAG evaluation workflow
+# Override any of these values via command-line arguments
+
+# Evaluator LLM configuration
+llm:
+  model: "gpt-4o-mini"
+  provider: "openai"
+
+# Evaluation metrics to run
+# Available: faithfulness, context_precision, context_recall, answer_relevancy,
+#            factual_correctness, answer_correctness, answer_similarity,
+#            context_entity_recall, noise_sensitivity, aspect_critic
+metrics:
+  - faithfulness
+  - context_precision
+  - answer_relevancy
+  - context_recall
+
+# Data source configuration
+data:
+  # path: "data/samples.json"  # Uncomment and set to your data file
+
+# Evaluation runtime settings
+run_config:
+  timeout: 180          # Seconds before a single metric evaluation times out
+  max_retries: 10       # Number of retries on transient failures
+  max_workers: 16       # Maximum concurrent evaluation tasks
+  max_wait: 60          # Maximum wait time between retries (seconds)
+
+# Output configuration
+output:
+  # path: "results/evaluation_results.csv"  # Uncomment to auto-save results

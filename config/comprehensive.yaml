@@ -1,0 +1,22 @@
+# Comprehensive configuration: thorough evaluation with all common metrics
+# Use this for detailed quality assessment of your RAG system
+
+llm:
+  model: "gpt-4o"
+  provider: "openai"
+
+metrics:
+  - faithfulness
+  - context_precision
+  - context_recall
+  - answer_relevancy
+  - factual_correctness
+  - answer_correctness
+
+run_config:
+  timeout: 300
+  max_retries: 10
+  max_workers: 16
+
+output:
+  path: "results/comprehensive_eval.csv"

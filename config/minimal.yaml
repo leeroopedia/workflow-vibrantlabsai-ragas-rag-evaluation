@@ -1,0 +1,18 @@
+# Minimal configuration: fast evaluation with fewer metrics
+# Good for quick smoke tests of your RAG system
+
+llm:
+  model: "gpt-4o-mini"
+  provider: "openai"
+
+metrics:
+  - faithfulness
+  - answer_relevancy
+
+run_config:
+  timeout: 120
+  max_retries: 3
+  max_workers: 8
+
+output:
+  path: "results/minimal_eval.csv"

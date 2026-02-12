@@ -1,0 +1,42 @@
+[
+  {
+    "user_input": "Who introduced the theory of relativity?",
+    "response": "Albert Einstein introduced the theory of relativity.",
+    "retrieved_contexts": [
+      "Albert Einstein proposed the theory of relativity, which transformed our understanding of time, space, and gravity."
+    ],
+    "reference": "Albert Einstein proposed the theory of relativity, which transformed our understanding of time, space, and gravity."
+  },
+  {
+    "user_input": "Who was the first computer programmer?",
+    "response": "Ada Lovelace is regarded as the first computer programmer.",
+    "retrieved_contexts": [
+      "Ada Lovelace is regarded as the first computer programmer for her work on Charles Babbage's early mechanical computer, the Analytical Engine."
+    ],
+    "reference": "Ada Lovelace is regarded as the first computer programmer for her work on Charles Babbage's early mechanical computer, the Analytical Engine."
+  },
+  {
+    "user_input": "What did Isaac Newton contribute to science?",
+    "response": "Isaac Newton formulated the laws of motion and universal gravitation.",
+    "retrieved_contexts": [
+      "Isaac Newton formulated the laws of motion and universal gravitation, laying the foundation for classical mechanics."
+    ],
+    "reference": "Isaac Newton formulated the laws of motion and universal gravitation, laying the foundation for classical mechanics."
+  },
+  {
+    "user_input": "Who won two Nobel Prizes for research on radioactivity?",
+    "response": "Marie Curie won two Nobel Prizes for her research on radioactivity.",
+    "retrieved_contexts": [
+      "Marie Curie was a physicist and chemist who conducted pioneering research on radioactivity and won two Nobel Prizes."
+    ],
+    "reference": "Marie Curie was a physicist and chemist who conducted pioneering research on radioactivity and won two Nobel Prizes."
+  },
+  {
+    "user_input": "What is the theory of evolution by natural selection?",
+    "response": "Charles Darwin introduced the theory of evolution by natural selection.",
+    "retrieved_contexts": [
+      "Charles Darwin introduced the theory of evolution by natural selection in his book 'On the Origin of Species'."
+    ],
+    "reference": "Charles Darwin introduced the theory of evolution by natural selection in his book 'On the Origin of Species'."
+  }
+]
